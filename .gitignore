@@ -1,0 +1,14 @@
+# 私人资料及后续生成的结论：默认仅保存在本机
+/context/
+/conversation-context/inbox/
+/conversation-context/records/
+/conversation-context/reviews/
+/conversation-context/index.md
+/conversation-context/actions.md
+/conversation-context/patterns.md
+/conversation-context/expressions.md
+
+.DS_Store
+.env
+.env.*
+!.env.example
