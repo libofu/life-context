@@ -9,5 +9,7 @@
 3. 按 [复盘模板](templates/review.md) 写 `review.md`，确认后更新 `index.md`、`actions.md`、`expressions.md`；每周复盘放在 `reviews/`，跨记录模式放在 `patterns.md`。
 4. 经多次验证、本人确认且跨资料类型有用的结论，才进入根目录 `context/confirmed.md`。
 
+做生活观察时，按 [项目规则](../AGENTS.md) 核对归属、时间和录音覆盖，再用 [周期模板](templates/period.md) 比较具体经历。可结合 [本人关注点](templates/priorities.md) 和未录音的随手笔记。旧记录缺少新字段时，查看“核对与修订”，不确定处保留为未知，无需批量重写。
+
 所有个人记录和衍生复盘默认被 Git 忽略。没有音频时，仅分析文本能够支持的内容。
 
